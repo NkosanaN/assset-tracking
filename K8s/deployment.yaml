@@ -3,26 +3,30 @@ kind: Deployment
 metadata:
   name: item-transfer-deployment
 spec:
-  replicas: 1
+  replicas: 2
   selector:
     matchLabels:
       app: item-transfer
   template:
     metadata:
-      name: item-transfer
+      name: item-transfer-k8s
       labels:
+        env: prod
         app: item-transfer
     spec:
       containers:
       - name: item-transfer
         image: nkosanan/assettrackingsys
-        resources:
-          limits:
-            memory: "128Mi"
-            cpu: "500m"
         ports:
         - name: http-web-api 
           containerPort: 80          
+        resources:
+          requests:
+            cpu: 100m
+            memory: 100Mi
+          limits:
+            memory: "200Mi"
+            cpu: "200m"      
         env:
         - name: ASPNETCORE_URLS
           value: http://+:80
@@ -36,12 +40,12 @@ metadata:
 spec:
   selector:
     app: item-transfer
-  ports:
-  - name: http-web-api
-    port: 80  # <-- this is the port exposed by the service
-    targetPort: http-web-api  # <-- this must match the port exposed by the container
   # ports:
-  # - protocol: TCP
-  #   port: 8080  # <-- this is the port exposed by the service
-  #   targetPort: 80  # <-- this must match the port exposed by the container
+  # - name: http-web-api
+  #   port: 80  # <-- this is the port exposed by the service
+  #   targetPort: http-web-api  # <-- this must match the port exposed by the container
+  ports:
+  - protocol: TCP
+    port: 8082  # <-- this is the port exposed by the service
+    targetPort: 80  # <-- this must match the port exposed by the container
   type: LoadBalancer
