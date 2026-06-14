@@ -9,6 +9,8 @@ using Serilog;
 
 var builder = WebApplication.CreateBuilder(args);
 
+builder.AddServiceDefaults();
+
 // Add services to the container.
 builder.Services.AddControllers(opt =>
 {
@@ -28,6 +30,8 @@ builder.Host.UseSerilog(
 
 
 var app = builder.Build();
+
+app.MapDefaultEndpoints();
 app.UseMiddleware<ExceptionMiddleware>();
 
 

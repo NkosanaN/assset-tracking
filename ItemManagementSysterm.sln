@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.0.31903.59
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11822.322 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{FA30383B-8540-4713-AAC9-92093FB81272}"
 EndProject
@@ -22,6 +22,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 	EndProjectSection
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ItemManagementSystem.T1.Tests", "test\T1\ItemManagementSystem.T1.Tests\ItemManagementSystem.T1.Tests.csproj", "{EB15AF60-D97B-4CB6-885E-CC7A387D5AF8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ItemManagementSysterm.AppHost", "src\ItemManagementSysterm.AppHost\ItemManagementSysterm.AppHost.csproj", "{B189A3AF-274F-4230-8160-0582C42693B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ItemManagementSysterm.ServiceDefaults", "src\ItemManagementSysterm.ServiceDefaults\ItemManagementSysterm.ServiceDefaults.csproj", "{4B744117-7D9E-588C-9DE0-BAB43C011981}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -53,6 +57,14 @@ Global
 		{EB15AF60-D97B-4CB6-885E-CC7A387D5AF8}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EB15AF60-D97B-4CB6-885E-CC7A387D5AF8}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EB15AF60-D97B-4CB6-885E-CC7A387D5AF8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B189A3AF-274F-4230-8160-0582C42693B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B189A3AF-274F-4230-8160-0582C42693B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B189A3AF-274F-4230-8160-0582C42693B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B189A3AF-274F-4230-8160-0582C42693B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4B744117-7D9E-588C-9DE0-BAB43C011981}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B744117-7D9E-588C-9DE0-BAB43C011981}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B744117-7D9E-588C-9DE0-BAB43C011981}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B744117-7D9E-588C-9DE0-BAB43C011981}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -62,6 +74,7 @@ Global
 		{0814233E-DF61-45F7-9704-5CD1090395F3} = {FA30383B-8540-4713-AAC9-92093FB81272}
 		{C9BC7851-67A3-42C0-B384-C49A2BB4AE21} = {FA30383B-8540-4713-AAC9-92093FB81272}
 		{1253B613-C7C2-42B4-8ECA-950A88822DEB} = {FA30383B-8540-4713-AAC9-92093FB81272}
+		{695334F3-F3E1-4205-B03F-D3A851D4F447} = {FA30383B-8540-4713-AAC9-92093FB81272}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {BE5ED1EB-F793-45D9-BAB8-D9A1A57B85B9}
